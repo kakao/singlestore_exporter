@@ -1,4 +1,4 @@
-# OSS Notice | singlestore_exporter
+# OSS Notice | singlestore\_exporter #
 
 This application is Copyright © Kakao Corp. All rights reserved.
 
@@ -6,7 +6,7 @@ The following sets forth attribution notices for third party software that may b
 
 If you have any questions about these notices, please email us at [opensource@kakaocorp.com][opensource_kakaocorp.com]
 
-**Go-MySQL-Driver**
+ **Go-MySQL-Driver**
 
 https://github.com/go-sql-driver/mysql
 
@@ -14,7 +14,7 @@ Copyright property of respective owners
 
 Mozilla Public License 2.0
 
-**Logrus**
+ **Logrus**
 
 https://github.com/sirupsen/logrus
 
@@ -22,33 +22,31 @@ Copyright 2014 Simon Eskildsen
 
 MIT License
 
-**Logrus Prefixed Log Formatter**
+ **Logrus Prefixed Log Formatter**
 
 https://github.com/x-cray/logrus-prefixed-formatter
 
-Copyright 2017 Denis Parchenko
+Copyright (c) 2017 Denis Parchenko
 
 MIT License
 
-**lumberjack**
+ **lumberjack**
 
 https://github.com/natefinch/lumberjack
 
 Copyright 2014 Nate Finch
 
-Copyright 2014 Nate Finch
-
 MIT License
 
-**Prometheus Go client library**
+ **Prometheus Go client library**
 
-[https://github.com/prometheus/client_golang][https_github.com_prometheus_client_golang]
+[https://github.com/prometheus/client\_golang][https_github.com_prometheus_client_golang]
 
 Copyright 2012-2015 The Prometheus Authors
 
 Apache License 2.0
 
-**sqlx**
+ **sqlx**
 
 https://github.com/jmoiron/sqlx
 
@@ -56,9 +54,17 @@ Copyright 2013, Jason Moiron
 
 MIT License
 
-# Apache License 2.0
+ **Testify**
 
-```
+https://github.com/stretchr/testify
+
+Copyright 2012-2020 Mat Ryer, Tyler Bunnell and contributors.
+
+MIT License
+
+# Apache License 2.0 #
+
+``````````
 Apache License
 Version 2.0, January 2004
 http://www.apache.org/licenses/
@@ -132,11 +138,11 @@ distributed under the License is distributed on an "AS IS" BASIS,
 WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
-```
+``````````
 
-# MIT License
+# MIT License #
 
-```
+``````````
 MIT License
 
 Copyright (c) <year> <copyright holders>
@@ -146,11 +152,11 @@ Permission is hereby granted, free of charge, to any person obtaining a copy of 
 The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-```
+``````````
 
-# Mozilla Public License 2.0
+# Mozilla Public License 2.0 #
 
-```
+``````````
 Mozilla Public License Version 2.0
 
    1. Definitions
@@ -314,7 +320,8 @@ You may add additional accurate notices of copyright ownership.
 Exhibit B - "Incompatible With Secondary Licenses" Notice
 
 This Source Code Form is "Incompatible With Secondary Licenses", as defined by the Mozilla Public License, v. 2.0.
-```
+``````````
+
 
 [opensource_kakaocorp.com]: mailto:opensource@kakaocorp.com
 [https_github.com_prometheus_client_golang]: https://github.com/prometheus/client_golang
